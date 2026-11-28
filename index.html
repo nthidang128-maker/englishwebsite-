@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>github English – 4 Skills Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#FFD84D;--sky:#4CC9F0;--pink:#FF6FB5;--mint:#4ADE9C;--orange:#FF9F43;--ink:#2B2D5B;--bg:#FFF6D6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Baloo 2","Comic Sans MS","Trebuchet MS",sans-serif;font-size:18px;color:var(--ink);background:linear-gradient(180deg,#BDEBFF,var(--bg) 260px) fixed;min-height:100vh}
+.wrap{max-width:860px;margin:0 auto;padding:12px}
+header{background:var(--pink);color:#fff;border-radius:28px;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;box-shadow:0 6px 0 #D94C94}
+header h1{margin:0;font-size:1.7rem;flex:1;min-width:200px}
+.kids{font-size:2rem;display:inline-block;animation:w 2.4s ease-in-out 1}
+@keyframes w{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){.kids{animation:none}}
+.lv button{font:inherit;font-weight:800;border:3px solid #fff;background:transparent;color:#fff;border-radius:999px;padding:4px 14px;cursor:pointer}
+.lv button.on{background:#fff;color:var(--pink)}
+.stars{background:var(--sun);color:var(--ink);border-radius:999px;padding:4px 14px;font-weight:800}
+.weeks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.weeks button{font:inherit;font-weight:700;border:3px solid var(--sky);background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer;color:var(--ink)}
+.weeks button.on{background:var(--sky);color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:800;flex:1;min-width:110px;border:0;border-radius:20px 20px 0 0;padding:10px;cursor:pointer;color:#fff;opacity:.75}
+.tabs button.on{opacity:1;transform:translateY(-3px)}
+.card{background:#fff;border-radius:0 0 28px 28px;padding:18px;box-shadow:0 6px 0 rgba(43,45,91,.15);border:4px solid var(--c,var(--sky))}
+h2{margin:0 0 6px}
+.pass{background:#FFF9E0;border-radius:18px;padding:12px;line-height:1.5;margin:8px 0}
+.q{margin:12px 0}.q p{margin:4px 0;font-weight:700}
+.opt{font:inherit;display:block;width:100%;text-align:left;margin:6px 0;padding:8px 14px;border-radius:16px;border:3px solid #D8DDF5;background:#fff;cursor:pointer;color:var(--ink)}
+.opt:hover{border-color:var(--sky)}
+.opt.ok{background:#CFF7E3;border-color:var(--mint)}.opt.no{background:#FFD9E6;border-color:var(--pink)}
+.btn{font:inherit;font-weight:800;border:0;border-radius:999px;padding:8px 18px;margin:4px 6px 4px 0;color:#fff;background:var(--orange);cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.btn.b{background:var(--sky)}.btn.g{background:var(--mint);color:var(--ink)}
+.fb{font-weight:800;margin-top:10px}
+.w{display:inline-block;padding:0 6px;border-radius:8px;margin:2px}.w.y{background:#CFF7E3}.w.n{background:#FFD9E6}
+textarea{width:100%;min-height:130px;font:inherit;border-radius:16px;border:3px solid #D8DDF5;padding:10px}
+table{width:100%;border-collapse:collapse;text-align:center}th,td{padding:6px;border-bottom:2px dashed #D8DDF5}
+.bar{height:20px;background:#E6E9FA;border-radius:99px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--mint),var(--sun))}
+.sp{border:3px dashed var(--orange);border-radius:18px;padding:10px;margin:10px 0}
+:focus-visible{outline:4px solid var(--ink);outline-offset:2px}
+</style></head>
+<body><div class="wrap">
+<header><span class="kids" aria-hidden="true">👧🧒👦🐼</span><h1>github English</h1>
+<div class="lv" role="group" aria-label="Level"><button data-l="A2">Primary A2</button> <button data-l="B1">Secondary B1</button></div>
+<span class="stars" id="stars"></span></header>
+<div class="weeks" id="weeks" role="group" aria-label="Weeks"></div>
+<div class="tabs" id="tabs"></div>
+<main class="card" id="main"></main>
+<p style="text-align:center;font-size:.85rem">Best in Chrome or Edge for speaking practice. Your progress is saved on this device.</p>
+</div>
+<script>
+const D={A2:[
+{t:"Hello!",r:"Hi! My name is Mia. I am nine. I have a brother, Leo. He is six. We live with Mum, Dad and a cat. The cat is Coco.",q:[["How old is Mia?",["Six","Nine","Ten"],1],["Who is Coco?",["Her sister","Her cat","Her friend"],1]],l:["Hello, I am Tom. I am eight years old.",["How old is Tom?",["Six","Eight","Nine"],1]],s:["Hello, my name is Mia.","I am nine years old."],w:["Write about you: name, age, family.",["my name","I am","I have"],15]},
+{t:"My School",r:"Ben goes to school by bus. He has English, maths and art. His favourite subject is art. At break he plays with his friends in the playground.",q:[["How does Ben go to school?",["By bus","On foot","By car"],0],["What is his favourite subject?",["Maths","English","Art"],2]],l:["I have English on Monday and maths on Tuesday.",["When is English?",["Monday","Tuesday","Friday"],0]],s:["This is my classroom.","I like art and music."],w:["Write about your school day.",["school","my favourite","I like"],15]},
+{t:"Food",r:"Lily likes fruit. For breakfast she eats an apple and drinks milk. For lunch she has rice and chicken. She doesn't like fish.",q:[["What does Lily drink for breakfast?",["Juice","Milk","Water"],1],["What doesn't she like?",["Fish","Chicken","Rice"],0]],l:["I would like a sandwich and some orange juice, please.",["What drink does she want?",["Milk","Tea","Orange juice"],2]],s:["I like apples and bananas.","Can I have some water, please?"],w:["Write about your favourite food.",["I like","I don't like","for lunch"],15]},
+{t:"Animals",r:"The elephant is big. The mouse is small. Monkeys can climb trees. Fish can swim but they can't run. Birds can fly.",q:[["Which animal is small?",["Elephant","Mouse","Monkey"],1],["What can fish do?",["Fly","Run","Swim"],2]],l:["My dog is brown and it can jump very high.",["What colour is the dog?",["Black","Brown","White"],1]],s:["A monkey can climb trees.","My favourite animal is a panda."],w:["Describe your favourite animal.",["can","it is","I like"],15]},
+{t:"Weather",r:"Today is sunny and hot. Sam wears a T-shirt and shorts. Tomorrow it will be rainy, so he will take an umbrella.",q:[["What is the weather today?",["Rainy","Sunny","Cold"],1],["What will Sam take tomorrow?",["An umbrella","A hat","A ball"],0]],l:["It is cold and windy today. Wear your coat!",["What should you wear?",["A coat","Shorts","Sunglasses"],0]],s:["It is sunny today.","What is the weather like?"],w:["Write about today's weather and your clothes.",["today","it is","I wear"],15]},
+{t:"Daily Routine",r:"Anna gets up at seven o'clock. She has breakfast at half past seven. She goes to school at eight. After school she does her homework and goes to bed at nine.",q:[["When does Anna get up?",["At six","At seven","At eight"],1],["What does she do after school?",["Plays games","Does homework","Watches TV"],1]],l:["I brush my teeth and go to bed at nine o'clock.",["What time does he go to bed?",["Eight","Nine","Ten"],1]],s:["I get up at seven.","I go to bed at nine."],w:["Write about your morning.",["I get up","I have","I go"],15]},
+{t:"Hobbies",r:"Tom loves football. He plays on Saturday with his friends. His sister Eva likes drawing and singing. On Sunday they ride bikes in the park.",q:[["When does Tom play football?",["Saturday","Sunday","Friday"],0],["What does Eva like?",["Football","Swimming","Drawing"],2]],l:["I like swimming and reading books in my free time.",["What does she like?",["Swimming and reading","Dancing","Cooking"],0]],s:["I like playing football.","She can sing and dance."],w:["Write about your hobbies.",["I like","I can","on Sunday"],15]},
+{t:"Holidays",r:"In summer, Nam goes to the beach with his family. They swim in the sea and build sandcastles. In the evening they eat ice cream. It is a fantastic holiday!",q:[["Where does Nam go?",["The mountains","The beach","The city"],1],["What do they eat in the evening?",["Pizza","Cake","Ice cream"],2]],l:["We are going to visit my grandma by train next week.",["How will they travel?",["By car","By train","By plane"],1]],s:["I go to the beach in summer.","We build sandcastles."],w:["Write about your dream holiday.",["I want","we","beach"],15]}],
+B1:[
+{t:"Introductions",r:"My name is Hana and I'm thirteen. I've lived in Vinh since I was born. I'm quite shy at first, but once I know people I talk a lot. I'm learning the guitar because music helps me relax.",q:[["How does Hana feel with new people?",["Confident","Shy at first","Angry"],1],["Why does she play guitar?",["To relax","To get famous","To meet people"],0]],l:["I've been learning English for four years and I'd like to study abroad one day.",["What does the speaker want?",["To teach","To study abroad","To stop English"],1]],s:["I've been learning English for four years.","I'm quite shy, but I enjoy meeting new people."],w:["Introduce yourself: personality, interests and a goal.",["because","I'd like to","although"],35]},
+{t:"School Life",r:"Students at Lam's school wear uniforms and have eight lessons a day. Although the schedule is tiring, Lam enjoys science club on Fridays, where they build small robots. He thinks schools should give students more time for hobbies.",q:[["What does Lam do on Fridays?",["Sports","Science club","Extra maths"],1],["What does Lam think?",["Uniforms are bad","Lessons are easy","Students need more hobby time"],2]],l:["If I had more free time, I would join the drama club.",["What would the speaker do?",["Join drama club","Study more","Leave school"],0]],s:["I think schools should have fewer exams.","If I had more time, I would join a club."],w:["Write about what you would change at school.",["should","because","if"],35]},
+{t:"Healthy Eating",r:"Eating healthy isn't about giving up everything you love. Nutritionists say you should eat vegetables every day, drink plenty of water and avoid too many sugary drinks. A balanced breakfast gives you energy for the whole morning.",q:[["What should we avoid?",["Water","Too many sugary drinks","Vegetables"],1],["What does breakfast give you?",["Energy","Homework","Sleep"],0]],l:["You shouldn't skip breakfast because it keeps you active all morning.",["Why not skip breakfast?",["It's cheap","It keeps you active","It's tasty"],1]],s:["You should drink plenty of water.","I try not to eat too much sugar."],w:["Give advice for a healthy lifestyle.",["should","shouldn't","because"],35]},
+{t:"Environment",r:"Plastic pollution is a serious problem. Every year, millions of tons of plastic end up in the ocean. We can help by using reusable bottles, recycling paper and glass, and cycling instead of riding a motorbike for short trips.",q:[["What is the problem?",["Plastic pollution","Hot weather","Noise"],0],["How can we help?",["Use reusable bottles","Buy more plastic","Waste water"],0]],l:["If we don't protect the forests, many animals will lose their homes.",["What will animals lose?",["Food","Their homes","Their babies"],1]],s:["We must reduce plastic waste.","If we recycle, we will protect nature."],w:["Write how students can protect the environment.",["recycle","if","we can"],35]},
+{t:"Technology",r:"Smartphones have changed how teenagers study and communicate. They can look up information in seconds and join online classes. However, spending too many hours on screens can affect sleep and concentration.",q:[["What is one benefit?",["Finding information fast","Better sleep","Less homework"],0],["What can too much screen time harm?",["Hearing","Sleep and focus","Shoes"],1]],l:["I use my tablet to practise English, but I never use it after ten o'clock.",["When doesn't he use it?",["Before school","After ten","At lunch"],1]],s:["Technology makes learning easier.","However, we shouldn't spend too much time online."],w:["Write the advantages and disadvantages of smartphones.",["however","advantage","disadvantage"],40]},
+{t:"Daily Routines",r:"On school days Minh's alarm rings at 6 a.m. He usually cycles to school, but when it's raining his mother drives him. He has been doing his homework before dinner since last year, which helps him relax in the evening.",q:[["How does Minh usually go to school?",["By bicycle","By bus","On foot"],0],["When does he do homework?",["After dinner","Before dinner","At school"],1]],l:["I used to wake up late, but now I get up at six every day.",["What has changed?",["He gets up earlier","He sleeps more","He walks"],0]],s:["I usually cycle to school.","I used to stay up late, but now I sleep early."],w:["Compare your routine now and in the past.",["used to","usually","now"],35]},
+{t:"Sports & Hobbies",r:"Volleyball is Linh's favourite sport. She has practised twice a week since she joined the school team. Last month they won a tournament, and she felt proud. Playing in a team has taught her to cooperate.",q:[["How often does Linh practise?",["Once a week","Twice a week","Every day"],1],["What has she learned?",["To cooperate","To cook","To draw"],0]],l:["We were losing, but we kept trying and finally won the match.",["What happened in the end?",["They lost","They won","They stopped"],1]],s:["I've played volleyball since I was ten.","Playing in a team teaches us to cooperate."],w:["Write about a sport or hobby you enjoy.",["since","because","I enjoy"],40]},
+{t:"Travel",r:"Last summer Tuan travelled to Da Nang with his cousins. They stayed in a small hotel near the beach and tried local seafood. Although it rained on the second day, they visited the Marble Mountains and took lots of photos.",q:[["Where did Tuan stay?",["A tent","A small hotel","A friend's house"],1],["What happened on day two?",["It rained","They flew home","They got lost"],0]],l:["We're going to travel by train because it's cheaper and more comfortable.",["Why the train?",["It's cheaper and comfortable","It's faster","It's the only way"],0]],s:["Last summer I travelled with my family.","Although it rained, we had a wonderful time."],w:["Write about a memorable trip.",["last","although","we visited"],40]}]};
+const T=[["r","📖 Reading","#4CC9F0"],["l","🎧 Listening","#FF6FB5"],["s","🎤 Speaking","#FF9F43"],["w","✏️ Writing","#2fbf80"],["p","⭐ Progress","#8B6CF6"]];
+const $=s=>document.querySelector(s);
+let lv="A2",wk=0,tab="r",P={};
+try{P=JSON.parse(localStorage.getItem("ghe"))||{}}catch(e){}
+const get=(l,w,k)=>(P[l]&&P[l][w]&&P[l][w][k])||0;
+function save(k,v){P[lv]=P[lv]||{};P[lv][wk]=P[lv][wk]||{};P[lv][wk][k]=Math.max(get(lv,wk,k),v);try{localStorage.setItem("ghe",JSON.stringify(P))}catch(e){}head()}
+const star=l=>{let n=0;for(let w=0;w<8;w++)"rlsw".split("").forEach(k=>{if(get(l,w,k)>=70)n++});return n};
+function head(){
+ document.querySelectorAll(".lv button").forEach(b=>b.classList.toggle("on",b.dataset.l==lv));
+ $("#stars").textContent="⭐ "+star(lv)+" / 32";
+ $("#weeks").innerHTML="";
+ for(let w=0;w<8;w++){const b=document.createElement("button"),done="rlsw".split("").every(k=>get(lv,w,k)>=70);
+  b.textContent="Week "+(w+1)+(done?" ✅":"");b.className=w==wk?"on":"";b.onclick=()=>{wk=w;head();render()};$("#weeks").append(b)}
+ $("#tabs").innerHTML="";
+ T.forEach(([k,n,c])=>{const b=document.createElement("button");b.textContent=n;b.style.background=c;b.className=k==tab?"on":"";b.onclick=()=>{tab=k;head();render()};$("#tabs").append(b)});
+ const c=T.find(x=>x[0]==tab)[2];$("#main").style.setProperty("--c",c);
+}
+function speak(t,slow){if(!window.speechSynthesis)return alert("Your browser can't read aloud. Try Chrome or Edge.");const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=slow?.6:(lv=="A2"?.8:.95);speechSynthesis.cancel();speechSynthesis.speak(u)}
+function mcq(el,items,key,msg){
+ let got=0,n=0;const fb=document.createElement("div");fb.className="fb";
+ items.forEach(([q,o,a])=>{const d=document.createElement("div");d.className="q";d.innerHTML="<p>"+q+"</p>";
+  o.forEach((t,i)=>{const b=document.createElement("button");b.className="opt";b.textContent=t;
+   b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;n++;
+    if(i==a){got++;b.classList.add("ok")}else{b.classList.add("no");d.children[a+1].classList.add("ok")}
+    if(n==items.length){const s=Math.round(got/n*100);fb.textContent=(s>=70?"🎉 Great job! ":"💪 Try again next time! ")+got+"/"+n+" correct ("+s+"%)";save(key,s)}};
+   d.append(b)});el.append(d)});
+ el.append(fb)}
+const nz=s=>s.toLowerCase().replace(/[^a-z' ]/g," ").split(/\s+/).filter(Boolean);
+function render(){
+ const d=D[lv][wk],m=$("#main");m.innerHTML="";
+ const h=document.createElement("h2");h.textContent="Week "+(wk+1)+": "+d.t+" ("+(lv=="A2"?"Primary A2":"Secondary B1")+")";m.append(h);
+ if(tab=="r"){
+  m.insertAdjacentHTML("beforeend",'<p>Read the story, then answer.</p><div class="pass">'+d.r+'</div><button class="btn b" id="rd">🔊 Read to me</button>');
+  $("#rd").onclick=()=>speak(d.r);mcq(m,d.q,"r")}
+ if(tab=="l"){
+  m.insertAdjacentHTML("beforeend",'<p>Listen carefully, then choose the answer.</p><button class="btn" id="p1">🔊 Play</button><button class="btn b" id="p2">🐢 Slow</button><button class="btn g" id="p3">👀 Show text</button><div class="pass" id="tx" hidden>'+d.l[0]+"</div>");
+  $("#p1").onclick=()=>speak(d.l[0]);$("#p2").onclick=()=>speak(d.l[0],1);$("#p3").onclick=()=>{$("#tx").hidden=!$("#tx").hidden};
+  mcq(m,[d.l[1]],"l")}
+ if(tab=="s"){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition,sc=[];
+  m.insertAdjacentHTML("beforeend","<p>Listen, then press the microphone and say the sentence.</p>"+(SR?"":"<p class='fb'>⚠️ Speech recognition isn't available here. Use Chrome or Edge. You can still practise and tap “I said it”.</p>"));
+  const fin=()=>{if(sc.filter(x=>x!=null).length==d.s.length)save("s",Math.round(sc.reduce((a,b)=>a+b,0)/sc.length))};
+  d.s.forEach((p,i)=>{const b=document.createElement("div");b.className="sp";
+   b.innerHTML='<div style="font-size:1.2rem;font-weight:700">'+p+'</div><button class="btn b">🔊 Listen</button><button class="btn">🎤 Speak</button><div class="fb"></div>';
+   const [bl,bs,out]=[...b.children].slice(1);bl.onclick=()=>speak(p);
+   bs.onclick=()=>{
+    if(!SR){sc[i]=70;out.textContent="👍 Nice practice!";return fin()}
+    const r=new SR();r.lang="en-US";r.maxAlternatives=3;out.textContent="🎙️ Listening…";
+    r.onresult=e=>{const heard=nz(e.results[0][0].transcript),set=new Set(heard),tg=p.split(/\s+/);let hit=0;
+     out.innerHTML=tg.map(w=>{const ok=set.has(nz(w)[0]);if(ok)hit++;return'<span class="w '+(ok?"y":"n")+'">'+w+"</span>"}).join("");
+     const s=Math.round(hit/tg.length*100);out.insertAdjacentHTML("beforeend","<br>"+(s>=80?"🌟 Excellent!":s>=50?"👍 Good, try again!":"💪 Listen and try again.")+" "+s+"%");
+     sc[i]=Math.max(sc[i]||0,s);fin()};
+    r.onerror=()=>{out.textContent="😕 I couldn't hear you. Check your microphone permission."};
+    r.onend=()=>{if(out.textContent.startsWith("🎙"))out.textContent="😕 Nothing heard. Try again."};
+    r.start()};
+   m.append(b)})}
+ if(tab=="w"){
+  const [pr,kw,min]=d.w;
+  m.insertAdjacentHTML("beforeend","<p><b>"+pr+"</b></p><p>Try to use: "+kw.map(k=>'<span class="w y">'+k+"</span>").join(" ")+" · at least "+min+" words</p><textarea id='ta' aria-label='Your writing'></textarea><button class='btn g' id='ck'>✅ Check my writing</button><div class='fb' id='wf'></div>");
+  $("#ck").onclick=()=>{const t=$("#ta").value.trim(),w=t.split(/\s+/).filter(Boolean),L=t.toLowerCase(),used=kw.filter(k=>L.includes(k.toLowerCase()));
+   const c=[[w.length>=min,"Length: "+w.length+" words (goal "+min+")"],[used.length>=2,"Useful words used: "+used.length+"/"+kw.length],[t&&!/(^|[.!?]\s+)[a-z]/.test(t),"Every sentence starts with a capital letter"],[/[.!?]$/.test(t),"Ends with . ! or ?"],[t&&!/\bi\b/.test(t),"Capital “I” used"]];
+   const s=t?Math.round(c.filter(x=>x[0]).length/c.length*100):0;
+   $("#wf").innerHTML=c.map(x=>(x[0]?"✅ ":"💡 ")+x[1]).join("<br>")+"<br>"+(s>=80?"🌟 Wonderful writing! ":"✍️ Edit and check again! ")+s+"%";save("w",s)}}
+ if(tab=="p"){
+  const tot=star(lv),pc=Math.round(tot/32*100);
+  m.insertAdjacentHTML("beforeend","<p>You have <b>"+tot+"</b> of 32 stars (70% or more earns a star).</p><div class='bar'><i style='width:"+pc+"%'></i></div><p>"+(pc==100?"🏆 Champion!":pc>=50?"🚀 Super learner!":pc>0?"🌱 Keep growing!":"👋 Start with Week 1!")+"</p>");
+  let h="<table><tr><th>Week</th><th>📖</th><th>🎧</th><th>🎤</th><th>✏️</th></tr>";
+  for(let w=0;w<8;w++){h+="<tr><td>"+(w+1)+"</td>"+"rlsw".split("").map(k=>{const v=get(lv,w,k);return"<td>"+(v?(v>=70?"⭐":"")+v+"%":"–")+"</td>"}).join("")+"</tr>"}
+  m.insertAdjacentHTML("beforeend",h+"</table><button class='btn' id='rs'>Reset progress</button>");
+  $("#rs").onclick=()=>{if(confirm("Delete all saved progress on this device?")){P={};try{localStorage.removeItem("ghe")}catch(e){}head();render()}}}
+}
+document.querySelectorAll(".lv button").forEach(b=>b.onclick=()=>{lv=b.dataset.l;head();render()});
+head();render();
+</script></body></html>
